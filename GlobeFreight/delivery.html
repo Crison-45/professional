@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobeFreight</title>
+    <link rel="stylesheet" href="delivery.css">
+    <link rel="shortcut icon" href="images/fav.jpg" type="image/x-icon">
+</head>
+<body>
+    <div class="top-contact-bar">
+  <div class="top-bar-right">
+    <span><strong>Tel:</strong> +123-456-7890</span>
+    <span><strong>Hours:</strong> Mon–Sat 8am–6pm</span>
+    <span><strong>Email:</strong> info@shippingco.com</span>
+  </div>
+  <div class="top-bar-left">
+    <a href="clogin.html" class="top-link">Login</a>
+    <span>|</span>
+    <a href="clogin.html" class="top-link">Register</a>
+  </div>
+</div>
+
+    <nav>
+  <div class="nav-container">
+    <div class="logo"><a href="shiphome.html">GlobeFreight</a></div>
+    <div class="hamburger" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li class="nav-item" onclick="toggleDropdown(this)">
+        <a href="services.html">Services</a>
+        <div class="dropdown">
+          <a href="air.html">Air Freight</a>
+          <a href="sea.html">Sea Freight</a>
+          <a href="land.html">Land Transport</a>
+        </div>
+      </li>
+      <li class="nav-item" onclick="toggleDropdown(this)">
+        <a href="about.html">About</a>
+        <div class="dropdown">
+          <!-- <a href="#">Our Story</a>
+          <a href="#">Mission & Vision</a>
+          <a href="#">Team</a> -->
+        </div>
+      </li>
+      <li class="nav-item" onclick="toggleDropdown(this)">
+        <a href="#">Tracking</a>
+        <div class="dropdown">
+          <a href="clogin.html">Customer Login</a>
+          <a href="delivery.html">Delivery Status</a>
+          <a href="#">Support</a>
+        </div>
+      </li>
+      <li class="nav-item" onclick="toggleDropdown(this)">
+        <a href="shipcontact.html">Contact</a>
+        <!-- <div class="dropdown">
+          <a href="#">Email</a>
+          <a href="#">Phone</a>
+          <a href="#">Locations</a>
+        </div> -->
+      </li>
+    </ul>
+  </div>
+</nav>
+<div class="hero-container">
+  <div class="hero-content">
+    <h1>Delivery / Tracking Status</h1>
+    <!-- <p>Connecting you to the world, one shipment at a time.</p> -->
+  </div>
+</div>
+
+
+<script>
+  function toggleMenu() {
+    const navLinks = document.getElementById('navLinks');
+    navLinks.classList.toggle('active');
+  }
+
+  function toggleDropdown(item) {
+    const isMobile = window.innerWidth <= 768;
+    if (isMobile) {
+      item.classList.toggle('open');
+    }
+  }
+</script>
+</body>
+</html>

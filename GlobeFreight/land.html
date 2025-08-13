@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobeFreight</title>
+    <link rel="stylesheet" href="land.css">
+    <link rel="shortcut icon" href="images/fav.jpg" type="image/x-icon">
+</head>
+<body>
+    <div class="top-contact-bar">
+  <div class="top-bar-right">
+    <span><strong>Tel:</strong> +123-456-7890</span>
+    <span><strong>Hours:</strong> Mon–Sat 8am–6pm</span>
+    <span><strong>Email:</strong> info@shippingco.com</span>
+  </div>
+  <div class="top-bar-left">
+    <a href="clogin.html" class="top-link">Login</a>
+    <span>|</span>
+    <a href="clogin.html" class="top-link">Register</a>
+  </div>
+</div>
+
+    <nav>
+  <div class="nav-container">
+    <div class="logo"><a href="shiphome.html">GlobeFreight</a></div>
+    <div class="hamburger" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li class="nav-item" onclick="toggleDropdown(this)">
+        <a href="services.html">Services</a>
+        <div class="dropdown">
+          <a href="air.html">Air Freight</a>
+          <a href="sea.html">Sea Freight</a>
+          <a href="land.html">Land Transport</a>
+        </div>
+      </li>
+      <li class="nav-item" onclick="toggleDropdown(this)">
+        <a href="about.html">About</a>
+        <div class="dropdown">
+          <!-- <a href="#">Our Story</a>
+          <a href="#">Mission & Vision</a>
+          <a href="#">Team</a> -->
+        </div>
+      </li>
+      <li class="nav-item" onclick="toggleDropdown(this)">
+        <a href="#">Tracking</a>
+        <div class="dropdown">
+          <a href="clogin.html">Customer Login</a>
+          <a href="delivery.html">Delivery Status</a>
+          <a href="#">Support</a>
+        </div>
+      </li>
+      <li class="nav-item" onclick="toggleDropdown(this)">
+        <a href="shipcontact.html">Contact</a>
+        <!-- <div class="dropdown">
+          <a href="#">Email</a>
+          <a href="#">Phone</a>
+          <a href="#">Locations</a>
+        </div> -->
+      </li>
+    </ul>
+  </div>
+</nav>
+<div class="hero-container">
+  <div class="hero-content">
+    <h1>Car Shipping Service</h1>
+    <p>Connecting you to the world, one shipment at a time.</p>
+  </div>
+</div>
+<div class="air-freight-container">
+  <div class="air-freight-image">
+    <img src="images/co.jpg" alt="Air Freight Shipping">
+  </div>
+  <div class="air-freight-content">
+    <h2>Car Shipping Service</h2>
+    <p>
+      Our car shipping solutions guarantee fast, safe, and efficient delivery of your cargo worldwide.
+      Whether it's urgent goods or regular shipments, we provide reliable air transport tailored to your needs.
+    </p>
+    <p>
+      We specialize in fast and secure air freight services designed to keep your business moving. With global air cargo networks and dedicated logistics partners, your goods are handled with care from pickup to final destination.
+    </p>
+    <p>
+      Whether you're shipping time-sensitive materials, electronics, pharmaceuticals, or heavy machinery, our air freight solutions provide customized services for importers, exporters, and manufacturers alike. Benefit from full cargo tracking, documentation handling, and real-time updates.
+    </p>
+    
+    <div class="tags">
+      <span class="tag">Express Delivery</span>
+      <span class="tag">Global Reach</span>
+      <span class="tag">Cargo Tracking</span>
+      <span class="tag">Customs Clearance</span>
+    </div>
+  </div>
+</div>
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- Address -->
+    <div class="footer-column">
+      <h3>Our Address</h3>
+      <p>
+        ShipIt Logistics Ltd.<br>
+        456 Portway Drive<br>
+        Manama, Bahrain<br>
+        Phone: +973 1234 5678<br>
+        Email: info@shipit.com
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <p><a href="/about.html">About Us</a></p>
+      <p><a href="/services.html">Services</a></p>
+      <p><a href="/tracking.html">Track Shipment</a></p>
+      <p><a href="/contact.html">Contact</a></p>
+    </div>
+
+    <!-- Useful Links -->
+    <div class="footer-column">
+      <h3>Useful Links</h3>
+      <p><a href="/privacy-policy.html">Privacy Policy</a></p>
+      <p><a href="/terms.html">Terms & Conditions</a></p>
+      <p><a href="/faq.html">FAQ</a></p>
+      <p><a href="/support.html">Customer Support</a></p>
+    </div>
+
+    <!-- Working Hours -->
+    <div class="footer-column">
+      <h3>Working Hours</h3>
+      <p>Mon - Fri: 8:00am – 6:00pm</p>
+      <p>Sat: 9:00am – 2:00pm</p>
+      <p>Sun: Closed</p>
+    </div>
+
+    <!-- Email Contact Form -->
+    <!-- <div class="footer-column">
+      <h3>Send Us a Message</h3>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="3" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div> -->
+
+  </div>
+
+  <div class="footer-bottom">
+    &copy; 2025 ShipIt Logistics. All rights reserved.
+  </div>
+</footer>
+
+
+
+<script>
+  function toggleMenu() {
+    const navLinks = document.getElementById('navLinks');
+    navLinks.classList.toggle('active');
+  }
+
+  function toggleDropdown(item) {
+    const isMobile = window.innerWidth <= 768;
+    if (isMobile) {
+      item.classList.toggle('open');
+    }
+  }
+</script>
+</body>
+</html>

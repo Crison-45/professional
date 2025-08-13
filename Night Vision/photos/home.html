@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIGHTVISION</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <nav>
+  <div class="logo"><Span>NIGHT</Span>VISION</div>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">About Us</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <div class="nav-right" id="navRight">
+    <a href="#">Sign In</a>
+    <a href="#">Cart</a>
+  </div>
+
+  <div class="hamburger" onclick="toggleMenu()">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-text">
+      <h4>NEW FASHION</h4>
+      <h1>Spring Summer<br>Collection</h1>
+      <button>SHOP NOW</button>
+    </div>
+  </section>
+  <section class="for-her-section">
+
+  <!-- Left Large Image -->
+  <div class="big-image">
+    <img src="pics/try1.avif" alt="Large model image">
+  </div>
+
+  <!-- Right Product Grid -->
+  <div class="product-grid">
+    <!-- Product 1 -->
+    <div class="product-card">
+      <div class="image-container">
+        <img src="pics/first.png" class="main-img" alt="Product 1">
+        <img src="pics/firstback.png" class="hover-img" alt="Product 1 Hover">
+      </div>
+      <div class="product-info">
+        <p>Oversized T-shirt</p>
+        <strong>$149.00</strong>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <div class="image-container">
+        <img src="pics/two.png" class="main-img" alt="Product 2">
+        <img src="pics/twobg.png" class="hover-img" alt="Product 2 Hover">
+      </div>
+      <div class="product-info">
+        <p>Printed Sweatshirt</p>
+        <strong>$199.00</strong>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <div class="image-container">
+        <img src="pics/three.jpg" class="main-img" alt="Product 3">
+        <img src="pics/threebg.jpg" class="hover-img" alt="Product 3 Hover">
+      </div>
+      <div class="product-info">
+        <p>Grey Pocket T-Shirt</p>
+        <strong>$450.00</strong>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+      <div class="image-container">
+        <img src="pics/four.png" class="main-img" alt="Product 4">
+        <img src="pics/fourbg.png" class="hover-img" alt="Product 4 Hover">
+      </div>
+      <div class="product-info">
+        <p>Ribbed Knit Top</p>
+        <strong>$120.00</strong>
+      </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product-card">
+      <div class="image-container">
+        <img src="pics/five.jpeg" class="main-img" alt="Product 5">
+        <img src="pics/fivebg.jpeg" class="hover-img" alt="Product 5 Hover">
+      </div>
+      <div class="product-info">
+        <p>Green Hoodie</p>
+        <strong>$230.00</strong>
+      </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="product-card">
+      <div class="image-container">
+        <img src="pics/six.webp" class="main-img" alt="Product 6">
+        <img src="pics/sixbg.webp" class="hover-img" alt="Product 6 Hover">
+      </div>
+      <div class="product-info">
+        <p>Cropped Top</p>
+        <strong>$89.00</strong>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="promo-section">
+
+  <!-- Left Side -->
+  <div class="promo-left">
+    <div class="text">
+      <h2>Sports Watch</h2>
+      <p>Bags & Accessories</p>
+    </div>
+    
+  </div>
+
+  <!-- Right Side -->
+  <div class="promo-right">
+    <div class="offer-text">
+      <h4>Big Sale</h4>
+      <h1>50% OFF</h1>
+    </div>
+    
+  </div>
+
+</section>
+
+  <div class="container">
+
+    <!-- Left: Product Grid -->
+    <div class="products">
+      <!-- Product 1 -->
+      <div class="product">
+        <img src="pics/first.png" class="main-img" alt="Product 1">
+        <img src="pics/firstback.png" class="hover-img" alt="Product 1 Hover">
+        <div class="product-name">T-shirt 1996</div>
+        <div class="product-price">$149.00</div>
+      </div>
+
+      <!-- Repeat for other products -->
+      <div class="product">
+        <img src="pics/two.png" class="main-img" alt="Product 2">
+        <img src="pics/twobg.png" class="hover-img" alt="Product 2 Hover">
+        <div class="product-name">Grey Pocket Tee</div>
+        <div class="product-price">$450.00</div>
+      </div>
+
+      <div class="product">
+          <img src="pics/three.jpg" class="main-img" alt="Product 3">
+          <img src="pics/threebg.jpg" class="hover-img" alt="Product 3 Hover">
+        <div class="product-name">Beige Sweatshirt</div>
+        <div class="product-price">$199.00</div>
+      </div>
+
+      <div class="product">
+        <img src="pics/four.png" class="main-img" alt="Product 4">
+        <img src="pics/fourbg.png" class="hover-img" alt="Product 4 Hover">
+        <div class="product-name">Green Hoodie</div>
+        <div class="product-price">$199.00</div>
+      </div>
+
+      <div class="product">
+        <img src="pics/five.jpeg" class="main-img" alt="Product 5">
+        <img src="pics/fivebg.jpeg" class="hover-img" alt="Product 5 Hover">
+        <div class="product-name">Red Knitwear</div>
+        <div class="product-price">$299.00</div>
+      </div>
+
+      <div class="product">
+        <img src="pics/six.webp" class="main-img" alt="Product 6">
+        <img src="pics/sixbg.webp" class="hover-img" alt="Product 6 Hover">
+        <div class="product-name">Black Tee</div>
+        <div class="product-price">$159.00</div>
+      </div>
+    </div>
+
+    <!-- Right: Big Image -->
+    <div class="big-image">
+      <img src="pics/him3.avif" alt="Main Hero">
+    </div>
+
+  </div>
+<br>
+  <div class="line">
+    <h3>UP TO 70% OFF THE ENTRIRE STORE! – MADE WITH LOVE by Night Vision</h3>
+  </div>
+
+  <div class="product-section">
+  <!-- Column: Top Rated -->
+  <div class="product-column">
+    <h2>Top Rated</h2>
+    <div class="product-item">
+      <img src="pics/first.png" alt="">
+      <div>
+        <p class="product-name">Oversized Fit T-shirt</p>
+        <p class="product-price">$149.00</p>
+      </div>
+    </div>
+    <div class="product-item">
+      <img src="pics/four.png" alt="">
+      <div>
+        <p class="product-name">Relaxed Fit Rib-knit jumper</p>
+        <p class="product-price">$299.00</p>
+      </div>
+    </div>
+    <div class="product-item">
+      <img src="pics/two.png" alt="">
+      <div>
+        <p class="product-name">Relaxed Fit Printed sweatshirt</p>
+        <p class="product-price">$199.00</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Column: Best Selling -->
+  <div class="product-column">
+    <h2>Best Selling</h2>
+    <div class="product-item">
+      <img src="pics/first.png" alt="">
+      <div>
+        <p class="product-name">Oversized Fit T-shirt</p>
+        <p class="product-price">$149.00</p>
+      </div>
+    </div>
+    <div class="product-item">
+      <img src="pics/four.png" alt="">
+      <div>
+        <p class="product-name">Relaxed Fit Rib-knit jumper</p>
+        <p class="product-price">$299.00</p>
+      </div>
+    </div>
+    <div class="product-item">
+      <img src="pics/two.png" alt="">
+      <div>
+        <p class="product-name">Relaxed Fit Printed sweatshirt</p>
+        <p class="product-price">$199.00</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Column: On Sale -->
+  <div class="product-column">
+    <h2>On Sale</h2>
+    <div class="product-item">
+      <img src="pics/first.png" alt="">
+      <div>
+        <p class="product-name">Oversized Fit T-shirt</p>
+        <p class="product-price">$149.00</p>
+      </div>
+    </div>
+    <div class="product-item">
+      <img src="pics/four.png" alt="">
+      <div>
+        <p class="product-name">Relaxed Fit Rib-knit jumper</p>
+        <p class="product-price">$299.00</p>
+      </div>
+    </div>
+    <div class="product-item">
+      <img src="pics/two.png" alt="">
+      <div>
+        <p class="product-name">Relaxed Fit Printed sweatshirt</p>
+        <p class="product-price">$199.00</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <div class="client-logos">
+  <img src="pics/logo1.jpg" alt="Client 1">
+  <img src="pics/logo2.jpg" alt="Client 2">
+  <img src="pics/logo3.jpg" alt="Client 3">
+  <img src="pics/logo4.jpg" alt="Client 4">
+  <img src="pics/logo5.jpg" alt="Client 5">
+  <img src="pics/logo6.jpg" alt="Client 6">
+  <img src="pics/logo1.jpg" alt="Client 7">
+</div>
+
+  <footer class="footer">
+  <div class="footer-container">
+    <!-- Column 1: Logo & Contact -->
+    <div class="footer-col">
+      <h2><span class="logo-highlight">NIGHT</span>VISION</h2>
+      <p>Calista Wise 7292 Dictum Av. Antonio, Italy.</p>
+      <p>(+01)-800-3456-88</p>
+      <p>admin@mail.com</p>
+      <p>yourdomain.com</p>
+      <div class="social-icons">
+        <i class="fab fa-x-twitter"></i>
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-pinterest-p"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+    <!-- Column 2: Links -->
+    <div class="footer-col">
+      <ul>
+        <li><a href="#">Delivery Information</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Condition</a></li>
+        <li><a href="#">Search Terms</a></li>
+        <li><a href="#">Order & Return</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Links -->
+    <div class="footer-col">
+      <ul>
+        <li><a href="#">Customer Service</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Condition</a></li>
+        <li><a href="#">Best Seller</a></li>
+        <li><a href="#">Manufactures</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4: Newsletter & Hours -->
+    <div class="footer-col">
+      <form class="subscribe-form">
+        <input type="email" placeholder="Enter your email here" required>
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+      <div class="hours">
+        <p><strong>Monday - Friday:</strong> 08:00 - 20:00</p>
+        <p><strong>Saturday:</strong> 09:00 - 21:00</p>
+        <p><strong>Sunday:</strong> 13:00 - 22:00</p>
+      </div>
+      <div class="payment-icons">
+        <img src="pics/down.png" alt="Visa">
+        
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>MakeYourWP © 2023 — All Right reserved!</p>
+    <div class="bottom-links">
+      <a href="#">Privacy & Cookies</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Accessibility</a>
+      <a href="#">Store Directory</a>
+      <a href="#">About</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('show');
+    document.getElementById('navRight').classList.toggle('show');
+  }
+</script>
+
+</body>
+</html>

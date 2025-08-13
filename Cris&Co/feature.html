@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Store Navbar</title>
+  <link rel="stylesheet" href="feature.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo"><a href="home.html">📱MobileHub</a></div>
+
+  <!-- Hamburger Menu -->
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <!-- Nav Links -->
+  <ul class="nav-links" id="nav-links">
+    <li class="dropdown">
+      <a href="#">Phones <i class="fas fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="smartphones.html">Smartphones</a></li>
+        <li><a href="feature.html">Feature Phones</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="accessories.html">Accessories <i class="fas fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="accessories.html">Cases</a></li>
+        <li><a href="accessories.html">Chargers</a></li>
+        <li><a href="accessories.html">Headphones</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="brands.html">Brands <i class="fas fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="brands.html">Apple</a></li>
+        <li><a href="brands.html">Samsung</a></li>
+        <li><a href="brands.html">Xiaomi</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- Icons -->
+  <div class="icons">
+    <i class="fas fa-search" id="search-btn"></i>
+    <i class="fas fa-user" id="login-btn"></i>
+    <i class="fas fa-shopping-cart" id="cart-btn"></i>
+  </div>
+</nav>
+
+<!-- Search Overlay -->
+<div class="search-overlay" id="search-overlay">
+  <input type="text" placeholder="Search products..." />
+  <i class="fas fa-times close-search" id="close-search"></i>
+</div>
+
+<!-- Login Modal -->
+<div class="login-modal" id="login-modal">
+  <div class="login-content">
+    <h2>Login</h2>
+    <input type="text" placeholder="Username" />
+    <input type="password" placeholder="Password" />
+    <button>Login</button>
+    <i class="fas fa-times close-login" id="close-login"></i>
+  </div>
+</div>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cart-sidebar">
+  <h2>Your Cart</h2>
+  <p>No items yet.</p>
+  <i class="fas fa-times close-cart" id="close-cart"></i>
+</div>
+
+<section class="hero-section">
+    <div class="hero-content">
+        <h1>Our Partenership Brands</h1>
+        <p>Partnership brands collaborate to combine strengths, share resources, and create products or services that deliver greater value to customers.</p>
+    </div>
+</section>
+
+<div class="feature-phone-container">
+    <h1>About Feature Phones</h1>
+    <p>
+        Feature phones are basic mobile devices that offer essential calling and texting functions, 
+        often with longer battery life and durable designs. They are ideal for users who prefer 
+        simplicity, reliability, and affordability without the complexities of smartphones.
+    </p>
+</div>
+
+<div class="products-section">
+    <h1>Feature Phones</h1>
+    <div class="products-grid">
+        <div class="product-card">
+            <img src="pictures/fp1.webp" alt="Nokia 105">
+            <h3>Nokia 105</h3>
+            <div class="price">$25</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/fp2.jpg" alt="Samsung Guru">
+            <h3>Samsung Guru</h3>
+            <div class="price">$30</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/fp3.jpg" alt="Itel 2160">
+            <h3>Itel 2160</h3>
+            <div class="price">$20</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/fp4.jpg" alt="Tecno T402">
+            <h3>Tecno T402</h3>
+            <div class="price">$28</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/ch.jpg" alt="Nokia 3310">
+            <h3>Nokia 3310</h3>
+            <div class="price">$35</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/fp6.jpg" alt="Infinix Smart Keypad">
+            <h3>Infinix Smart Keypad</h3>
+            <div class="price">$27</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Logo -->
+    <div class="footer-section logo-section">
+      <!-- <img src="your-logo.png" alt="Mobile Store Logo" class="footer-logo"> -->
+       📱MobileHub
+      <p>Your trusted mobile phone & accessories store.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-section newsletter-section">
+      <h3>Subscribe</h3>
+      <p>Get updates on latest deals and new arrivals.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom">
+    <p>&copy; 2025 Mobile Store. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+
+
+
+
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+const navLinks = document.getElementById('nav-links');
+menuToggle.addEventListener('click', () => {
+  navLinks.classList.toggle('active');
+});
+
+// Search
+const searchBtn = document.getElementById('search-btn');
+const searchOverlay = document.getElementById('search-overlay');
+const closeSearch = document.getElementById('close-search');
+
+searchBtn.addEventListener('click', () => {
+  searchOverlay.style.display = 'flex';
+});
+closeSearch.addEventListener('click', () => {
+  searchOverlay.style.display = 'none';
+});
+
+// Login
+const loginBtn = document.getElementById('login-btn');
+const loginModal = document.getElementById('login-modal');
+const closeLogin = document.getElementById('close-login');
+
+loginBtn.addEventListener('click', () => {
+  loginModal.style.display = 'flex';
+});
+closeLogin.addEventListener('click', () => {
+  loginModal.style.display = 'none';
+});
+
+// Cart
+const cartBtn = document.getElementById('cart-btn');
+const cartSidebar = document.getElementById('cart-sidebar');
+const closeCart = document.getElementById('close-cart');
+
+cartBtn.addEventListener('click', () => {
+  cartSidebar.style.display = 'block';
+});
+closeCart.addEventListener('click', () => {
+  cartSidebar.style.display = 'none';
+});
+</script>
+</body> 
+</html>

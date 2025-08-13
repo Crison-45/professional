@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Store Navbar</title>
+  <link rel="stylesheet" href="brands.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo"><a href="home.html">📱MobileHub</a></div>
+
+  <!-- Hamburger Menu -->
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <!-- Nav Links -->
+  <ul class="nav-links" id="nav-links">
+    <li class="dropdown">
+      <a href="#">Phones <i class="fas fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="smartphones.html">Smartphones</a></li>
+        <li><a href="feature.html">Feature Phones</a></li>
+        
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="accessories.html">Accessories <i class="fas fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="accessories.html">Cases</a></li>
+        <li><a href="accessories.html">Chargers</a></li>
+        <li><a href="accessories.html">Headphones</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="brands.html">Brands <i class="fas fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="brands.html">Apple</a></li>
+        <li><a href="brands.html">Samsung</a></li>
+        <li><a href="brands.html">Xiaomi</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- Icons -->
+  <div class="icons">
+    <i class="fas fa-search" id="search-btn"></i>
+    <i class="fas fa-user" id="login-btn"></i>
+    <i class="fas fa-shopping-cart" id="cart-btn"></i>
+  </div>
+</nav>
+
+<!-- Search Overlay -->
+<div class="search-overlay" id="search-overlay">
+  <input type="text" placeholder="Search products..." />
+  <i class="fas fa-times close-search" id="close-search"></i>
+</div>
+
+<!-- Login Modal -->
+<div class="login-modal" id="login-modal">
+  <div class="login-content">
+    <h2>Login</h2>
+    <input type="text" placeholder="Username" />
+    <input type="password" placeholder="Password" />
+    <button>Login</button>
+    <i class="fas fa-times close-login" id="close-login"></i>
+  </div>
+</div>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cart-sidebar">
+  <h2>Your Cart</h2>
+  <p>No items yet.</p>
+  <i class="fas fa-times close-cart" id="close-cart"></i>
+</div>
+
+<section class="hero-section">
+    <div class="hero-content">
+        <h1>Our Partenership Brands</h1>
+        <p>Partnership brands collaborate to combine strengths, share resources, and create products or services that deliver greater value to customers.</p>
+    </div>
+</section>
+
+<div class="about-containers">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple Logo">
+    <h1>About Apple</h1>
+    <p>
+        Apple Inc. is an American multinational technology company headquartered in Cupertino, California.
+        It is renowned for designing and manufacturing consumer electronics, computer software, and online
+        services. With iconic products like the iPhone, iPad, Mac, and Apple Watch, the company has
+        revolutionized technology and user experience. Apple's commitment to innovation, sleek design, and
+        seamless integration of hardware and software has made it one of the world's most valuable and
+        influential brands.
+    </p>
+</div>
+
+<div class="products-container">
+    <h1>Apple Products</h1>
+    <div class="product-grid">
+        <div class="product">
+            <img src="pictures/ip.webp" alt="iPhone 15 Pro Max">
+            <h3>iPhone 15 Pro Max</h3>
+            <div class="price">$1,199</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="pictures/pad.png" alt="iPad Pro 12.9">
+            <h3>iPad Pro 12.9"</h3>
+            <div class="price">$1,099</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="pictures/mac.jpg" alt="MacBook Pro 14">
+            <h3>MacBook Pro 14"</h3>
+            <div class="price">$1,999</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="pictures/ultra.jpg" alt="Apple Watch Ultra 2">
+            <h3>Apple Watch Ultra 2</h3>
+            <div class="price">$799</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="pictures/max.jpg" alt="AirPods Max">
+            <h3>AirPods Max</h3>
+            <div class="price">$549</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="pictures/tv.jpg" alt="Apple TV 4K">
+            <h3>Apple TV 4K</h3>
+            <div class="price">$129</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="pictures/hm.jpg" alt="HomePod">
+            <h3>HomePod</h3>
+            <div class="price">$299</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="pictures/mag.jpg">
+            <h3>Magic Keyboard</h3>
+            <div class="price">$299</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<div class="about-container" id="samsungCard">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" alt="Samsung Logo">
+    <h1>About Samsung</h1>
+    <p>
+        Samsung is a global leader in technology, renowned for its innovative electronics, appliances, 
+        and digital solutions. Headquartered in South Korea, the company develops cutting-edge products 
+        including smartphones, televisions, home appliances, and semiconductors. With a focus on quality, 
+        design, and sustainability, Samsung continues to shape the future of technology worldwide.
+    </p>
+</div>
+
+<div class="products-container">
+    <h1>Samsung Products</h1>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="pictures/sm1.webp" alt="Samsung Galaxy S22 Ultra">
+            <h3>Galaxy S22 Ultra</h3>
+            <p>$1,199</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/sm2.webp" alt="Samsung Galaxy S22">
+            <h3>Galaxy S22</h3>
+            <p>$899</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/sm3.jpg" alt="Samsung Galaxy Z Fold4">
+            <h3>Galaxy Z Fold4</h3>
+            <p>$1,799</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/sm4.webp" alt="Samsung Galaxy Z Flip4">
+            <h3>Galaxy Z Flip4</h3>
+            <p>$999</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/sm5.avif" alt="Samsung Galaxy Tab S8+">
+            <h3>Galaxy Tab S8+</h3>
+            <p>$1,099</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/sm6.jpg" alt="Samsung Galaxy Watch4 Classic">
+            <h3>Galaxy Watch4 Classic</h3>
+            <p>$349</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/sm7.jpg" alt="Samsung Galaxy Buds2">
+            <h3>Galaxy Buds2</h3>
+            <p>$149</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/sm8.avif" alt="Samsung QLED TV 55&quot;">
+            <h3>QLED TV 55"</h3>
+            <p>$1,299</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<div class="about-containe" id="xiaomiCard">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Xiaomi_logo.svg" alt="Xiaomi Logo">
+    <h1>About Xiaomi</h1>
+    <p>
+        Xiaomi is a leading global technology company that designs and manufactures smartphones, smart devices, 
+        and innovative electronics, delivering high-quality products at affordable prices. Known for its commitment 
+        to innovation, Xiaomi has built a strong community of loyal users worldwide.
+    </p>
+</div>
+
+<div class="product-section">
+    <h2>Xiaomi Products</h2>
+    <div class="products">
+        <div class="product-card">
+            <img src="pictures/x1.jpg" alt="Xiaomi 14">
+            <h3>Xiaomi 14</h3>
+            <div class="price">$799</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/x2.avif" alt="Redmi Note 13 Pro">
+            <h3>Redmi Note 13 Pro</h3>
+            <div class="price">$499</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/x3.avif" alt="Redmi Note 12 Pro">
+            <h3>Redmi Note 12 Pro</h3>
+            <div class="price">$399</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/x4.jpg" alt="Xiaomi Pad 6">
+            <h3>Xiaomi Pad 6</h3>
+            <div class="price">$349</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/x5.avif" alt="Xiaomi Watch 2 Pro">
+            <h3>Xiaomi Watch 2 Pro</h3>
+            <div class="price">$299</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/x6.webp" alt="Xiaomi Smart Band 8">
+            <h3>Xiaomi Smart Band 8</h3>
+            <div class="price">$49</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/x7.webp" alt="Xiaomi Robot Vacuum S10">
+            <h3>Xiaomi Robot Vacuum S10</h3>
+            <div class="price">$299</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="pictures/x8.jpg" alt="Xiaomi TV A Pro">
+            <h3>Xiaomi TV A Pro</h3>
+            <div class="price">$599</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Logo -->
+    <div class="footer-section logo-section">
+      <!-- <img src="your-logo.png" alt="Mobile Store Logo" class="footer-logo"> -->
+       📱MobileHub
+      <p>Your trusted mobile phone & accessories store.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-section newsletter-section">
+      <h3>Subscribe</h3>
+      <p>Get updates on latest deals and new arrivals.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom">
+    <p>&copy; 2025 Mobile Store. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+
+
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+const navLinks = document.getElementById('nav-links');
+menuToggle.addEventListener('click', () => {
+  navLinks.classList.toggle('active');
+});
+
+// Search
+const searchBtn = document.getElementById('search-btn');
+const searchOverlay = document.getElementById('search-overlay');
+const closeSearch = document.getElementById('close-search');
+
+searchBtn.addEventListener('click', () => {
+  searchOverlay.style.display = 'flex';
+});
+closeSearch.addEventListener('click', () => {
+  searchOverlay.style.display = 'none';
+});
+
+// Login
+const loginBtn = document.getElementById('login-btn');
+const loginModal = document.getElementById('login-modal');
+const closeLogin = document.getElementById('close-login');
+
+loginBtn.addEventListener('click', () => {
+  loginModal.style.display = 'flex';
+});
+closeLogin.addEventListener('click', () => {
+  loginModal.style.display = 'none';
+});
+
+// Cart
+const cartBtn = document.getElementById('cart-btn');
+const cartSidebar = document.getElementById('cart-sidebar');
+const closeCart = document.getElementById('close-cart');
+
+cartBtn.addEventListener('click', () => {
+  cartSidebar.style.display = 'block';
+});
+closeCart.addEventListener('click', () => {
+  cartSidebar.style.display = 'none';
+});
+
+document.querySelectorAll('.color').forEach(color => {
+  color.addEventListener('click', function() {
+    this.parentElement.querySelectorAll('.color').forEach(c => c.classList.remove('selected'));
+    this.classList.add('selected');
+  });
+});
+document.querySelectorAll('.add-to-cart').forEach(button => {
+  button.addEventListener('click', function() {
+    alert('Item added to cart!');
+  });
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+    const card = document.getElementById("samsungCard");
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                card.classList.add("show");
+            }
+        });
+    });
+
+    observer.observe(card);
+});
+document.addEventListener("DOMContentLoaded", () => {
+        const card = document.getElementById("xiaomiCard");
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    card.classList.add("show");
+                }
+            });
+        });
+
+        observer.observe(card);
+    });
+
+</script>
+</body> 
+</html>

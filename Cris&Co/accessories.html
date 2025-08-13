@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Store Navbar</title>
+  <link rel="stylesheet" href="accessories.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo"><a href="home.html">📱MobileHub</a></div>
+
+  <!-- Hamburger Menu -->
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <!-- Nav Links -->
+  <ul class="nav-links" id="nav-links">
+    <li class="dropdown">
+      <a href="#">Phones <i class="fas fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="smartphones.html">Smartphones</a></li>
+        <li><a href="feature.html">Feature Phones</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="accessories.html">Accessories <i class="fas fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="accessories.html">Cases</a></li>
+        <li><a href="accessories.html">Chargers</a></li>
+        <li><a href="accessories.html">Headphones</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="brands.html">Brands <i class="fas fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="brands.html">Apple</a></li>
+        <li><a href="brands.html">Samsung</a></li>
+        <li><a href="brands.html">Xiaomi</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- Icons -->
+  <div class="icons">
+    <i class="fas fa-search" id="search-btn"></i>
+    <i class="fas fa-user" id="login-btn"></i>
+    <i class="fas fa-shopping-cart" id="cart-btn"></i>
+  </div>
+</nav>
+
+<!-- Search Overlay -->
+<div class="search-overlay" id="search-overlay">
+  <input type="text" placeholder="Search products..." />
+  <i class="fas fa-times close-search" id="close-search"></i>
+</div>
+
+<!-- Login Modal -->
+<div class="login-modal" id="login-modal">
+  <div class="login-content">
+    <h2>Login</h2>
+    <input type="text" placeholder="Username" />
+    <input type="password" placeholder="Password" />
+    <button>Login</button>
+    <i class="fas fa-times close-login" id="close-login"></i>
+  </div>
+</div>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cart-sidebar">
+  <h2>Your Cart</h2>
+  <p>No items yet.</p>
+  <i class="fas fa-times close-cart" id="close-cart"></i>
+</div>
+
+<section class="hero-section">
+    <div class="hero-content">
+        <h1>Welcome to Our Website</h1>
+        <p>We bring you the best services with quality and care. Explore our features and discover what makes us unique.</p>
+    </div>
+</section>
+<h1 class="section-header">Phone Cases</h1>
+
+<section class="products-container">
+    <div class="product-card">
+        <img src="pictures/case1.jpg" alt="Product 1">
+        <div class="product-name">Product One</div>
+        <div class="price">$29.99</div>
+        <div class="color-options">
+            <div class="color-circle" style="background: red;" data-image="https://via.placeholder.com/300x200/ff0000"></div>
+            <div class="color-circle" style="background: blue;" data-image="https://via.placeholder.com/300x200/0000ff"></div>
+            <div class="color-circle" style="background: green;" data-image="https://via.placeholder.com/300x200/008000"></div>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="pictures/case2.jpg" alt="Product 2">
+        <div class="product-name">Product Two</div>
+        <div class="price">$34.99</div>
+        <div class="color-options">
+            <div class="color-circle" style="background: black;" data-image="https://via.placeholder.com/300x200/000000"></div>
+            <div class="color-circle" style="background: white;" data-image="https://via.placeholder.com/300x200/ffffff"></div>
+            <div class="color-circle" style="background: gray;" data-image="https://via.placeholder.com/300x200/808080"></div>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="pictures/case3.avif" alt="Product 3">
+        <div class="product-name">Product Three</div>
+        <div class="price">$49.99</div>
+        <div class="color-options">
+            <div class="color-circle" style="background: yellow;" data-image="https://via.placeholder.com/300x200/ffff00"></div>
+            <div class="color-circle" style="background: orange;" data-image="https://via.placeholder.com/300x200/ffa500"></div>
+            <div class="color-circle" style="background: pink;" data-image="https://via.placeholder.com/300x200/ffc0cb"></div>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="pictures/case4.avif" alt="Product 4">
+        <div class="product-name">Product Four</div>
+        <div class="price">$19.99</div>
+        <div class="color-options">
+            <div class="color-circle" style="background: purple;" data-image="https://via.placeholder.com/300x200/800080"></div>
+            <div class="color-circle" style="background: teal;" data-image="https://via.placeholder.com/300x200/008080"></div>
+            <div class="color-circle" style="background: gold;" data-image="https://via.placeholder.com/300x200/ffd700"></div>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="pictures/case5.jpg" alt="Product 5">
+        <div class="product-name">Product Five</div>
+        <div class="price">$24.99</div>
+        <div class="color-options">
+            <div class="color-circle" style="background: brown;" data-image="https://via.placeholder.com/300x200/a52a2a"></div>
+            <div class="color-circle" style="background: cyan;" data-image="https://via.placeholder.com/300x200/00ffff"></div>
+            <div class="color-circle" style="background: lime;" data-image="https://via.placeholder.com/300x200/00ff00"></div>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="pictures/case6.avif" alt="Product 6">
+        <div class="product-name">Product Six</div>
+        <div class="price">$39.99</div>
+        <div class="color-options">
+            <div class="color-circle" style="background: navy;" data-image="https://via.placeholder.com/300x200/000080"></div>
+            <div class="color-circle" style="background: magenta;" data-image="https://via.placeholder.com/300x200/ff00ff"></div>
+            <div class="color-circle" style="background: silver;" data-image="https://via.placeholder.com/300x200/c0c0c0"></div>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+</section>
+
+
+<h1 class="section-header">Phone Chargers</h1>
+
+<section class="products-container">
+    <div class="product-card">
+        <img src="pictures/char1.avif" alt="Product 1">
+        <div class="product-name">Product One</div>
+        <div class="price">$29.99</div>
+        <div class="color-options">
+            <div class="color-circle" style="background: red;" data-image="https://via.placeholder.com/300x200/ff0000"></div>
+            <div class="color-circle" style="background: blue;" data-image="https://via.placeholder.com/300x200/0000ff"></div>
+            <div class="color-circle" style="background: green;" data-image="https://via.placeholder.com/300x200/008000"></div>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="pictures/char2.jpg" alt="Product 2">
+        <div class="product-name">Product Two</div>
+        <div class="price">$34.99</div>
+        <div class="color-options">
+            <div class="color-circle" style="background: black;" data-image="https://via.placeholder.com/300x200/000000"></div>
+            <div class="color-circle" style="background: white;" data-image="https://via.placeholder.com/300x200/ffffff"></div>
+            <div class="color-circle" style="background: gray;" data-image="https://via.placeholder.com/300x200/808080"></div>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="pictures/char3.jpg" alt="Product 3">
+        <div class="product-name">Product Three</div>
+        <div class="price">$49.99</div>
+        <div class="color-options">
+            <div class="color-circle" style="background: yellow;" data-image="https://via.placeholder.com/300x200/ffff00"></div>
+            <div class="color-circle" style="background: orange;" data-image="https://via.placeholder.com/300x200/ffa500"></div>
+            <div class="color-circle" style="background: pink;" data-image="https://via.placeholder.com/300x200/ffc0cb"></div>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+</section>
+<h1 class="section-header">Headphones Collection</h1>
+
+<section class="product-grid">
+    <div class="product-card">
+        <img src="pictures/hp1.jpg" alt="Product 1">
+        <div class="price">$29.99</div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="pictures/hp2.avif" alt="Product 2">
+        <div class="price">$34.99</div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="pictures/hp3.jpg" alt="Product 3">
+        <div class="price">$49.99</div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="pictures/hp4.jpg" alt="Product 4">
+        <div class="price">$19.99</div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="pictures/hp5.avif" alt="Product 5">
+        <div class="price">$24.99</div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="pictures/hp7.jpg" alt="Product 6">
+        <div class="price">$39.99</div>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Logo -->
+    <div class="footer-section logo-section">
+      <!-- <img src="your-logo.png" alt="Mobile Store Logo" class="footer-logo"> -->
+       📱MobileHub
+      <p>Your trusted mobile phone & accessories store.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-section newsletter-section">
+      <h3>Subscribe</h3>
+      <p>Get updates on latest deals and new arrivals.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom">
+    <p>&copy; 2025 Mobile Store. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+
+
+
+
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+const navLinks = document.getElementById('nav-links');
+menuToggle.addEventListener('click', () => {
+  navLinks.classList.toggle('active');
+});
+
+// Search
+const searchBtn = document.getElementById('search-btn');
+const searchOverlay = document.getElementById('search-overlay');
+const closeSearch = document.getElementById('close-search');
+
+searchBtn.addEventListener('click', () => {
+  searchOverlay.style.display = 'flex';
+});
+closeSearch.addEventListener('click', () => {
+  searchOverlay.style.display = 'none';
+});
+
+// Login
+const loginBtn = document.getElementById('login-btn');
+const loginModal = document.getElementById('login-modal');
+const closeLogin = document.getElementById('close-login');
+
+loginBtn.addEventListener('click', () => {
+  loginModal.style.display = 'flex';
+});
+closeLogin.addEventListener('click', () => {
+  loginModal.style.display = 'none';
+});
+
+// Cart
+const cartBtn = document.getElementById('cart-btn');
+const cartSidebar = document.getElementById('cart-sidebar');
+const closeCart = document.getElementById('close-cart');
+
+cartBtn.addEventListener('click', () => {
+  cartSidebar.style.display = 'block';
+});
+closeCart.addEventListener('click', () => {
+  cartSidebar.style.display = 'none';
+});
+
+document.querySelectorAll('.color').forEach(color => {
+  color.addEventListener('click', function() {
+    this.parentElement.querySelectorAll('.color').forEach(c => c.classList.remove('selected'));
+    this.classList.add('selected');
+  });
+});
+document.querySelectorAll('.add-to-cart').forEach(button => {
+  button.addEventListener('click', function() {
+    alert('Item added to cart!');
+  });
+});
+document.querySelectorAll('.color-circle').forEach(circle => {
+    circle.addEventListener('click', function() {
+        const imgSrc = this.getAttribute('data-image');
+        const productCard = this.closest('.product-card');
+        const productImg = productCard.querySelector('img');
+        productImg.src = imgSrc;
+    });
+});
+document.querySelectorAll('.color-circle').forEach(circle => {
+        circle.addEventListener('click', function() {
+            const imgSrc = this.getAttribute('data-image');
+            const productCard = this.closest('.product-card');
+            const productImg = productCard.querySelector('img');
+            productImg.src = imgSrc;
+        });
+    });
+
+</script>
+</body> 
+</html>
